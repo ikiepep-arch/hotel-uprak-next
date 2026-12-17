@@ -1,0 +1,52 @@
+:root{--bg:#0c0c0e;--fg:#ece6d8;--card:#16161a;--line:#2a2a30;--head:#1d1d22;--top:#08080a;--pri:#b8964b;--gold:#d4b46a;--mut:#9a9486;--ok:#4f8a5b;--bad:#a94442;--inp:#3a3a42;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:Montserrat,system-ui,sans-serif;background:var(--bg);color:var(--fg);letter-spacing:.01em}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:.04em;color:var(--gold)}
+h1{font-size:30px;margin:6px 0 18px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+h2{font-size:20px;margin-top:0}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:var(--top);border-bottom:1px solid var(--pri);padding:14px 28px;font-size:13px}
+.top em{opacity:.7;font-style:normal}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;letter-spacing:.35em;font-weight:600;color:var(--gold)}
+.brand span{font-size:11px;letter-spacing:.5em;color:var(--fg);margin-left:6px;font-family:Montserrat,sans-serif;font-weight:300}
+.top button{background:transparent;color:var(--gold);border:1px solid var(--pri);margin-left:10px}
+.top button:hover{background:var(--pri);color:#14110a}
+.wrap{max-width:1000px;margin:24px auto;padding:0 16px}
+.card,.stat{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:16px;margin-bottom:16px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:end}
+.row label{display:flex;flex-direction:column;gap:4px;flex:1;min-width:130px;text-transform:uppercase;letter-spacing:.12em;font-size:10px;color:var(--mut)}
+input,select{padding:9px;border:1px solid var(--inp);border-radius:2px;font-size:14px;background:#101013;color:var(--fg)}
+input:focus,select:focus{outline:none;border-color:var(--pri)}
+button{padding:9px 14px;border:0;border-radius:2px;background:var(--pri);color:#14110a;cursor:pointer;text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:600}
+button:hover{filter:brightness(1.15)}
+button.sec{background:transparent;color:var(--fg);border:1px solid var(--inp)}
+button.bad{background:transparent;color:#d98a86;border:1px solid var(--bad)}
+button.ok{background:var(--ok);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}
+th{background:var(--head);text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--gold);font-weight:500}
+tr:hover td{background:rgba(184,150,75,.06)}
+.err{background:#2a1515;color:#e8a5a1;border:1px solid var(--bad);padding:8px 12px;border-radius:2px;margin-bottom:12px}
+.tabs{display:flex;gap:4px;margin-bottom:14px;border-bottom:1px solid var(--line)}
+.tabs button{background:transparent;color:var(--mut);border-radius:0;border-bottom:2px solid transparent}
+.tabs button.on{color:var(--gold);border-bottom-color:var(--pri)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:16px}
+.stat{margin:0;text-transform:uppercase;letter-spacing:.1em;font-size:10px;color:var(--mut);background:linear-gradient(160deg,#1a1a1f,#121215)}
+.stat b{display:block;margin-top:6px;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;color:var(--gold);letter-spacing:.02em;text-transform:none}
+.badge{padding:2px 8px;border:1px solid var(--pri);color:var(--gold);border-radius:2px;text-transform:uppercase;letter-spacing:.1em;font-size:10px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:radial-gradient(ellipse at 50% -10%,rgba(184,150,75,.28),transparent 60%),linear-gradient(160deg,#0a0a0c,#1b1611 55%,#0a0a0c)}
+.login.card{width:100%;max-width:400px;margin:0;padding:36px 32px;text-align:center;background:rgba(18,18,21,.92);border:1px solid rgba(184,150,75,.5);outline:1px solid rgba(184,150,75,.2);outline-offset:6px}
+.login input{width:100%;margin-bottom:10px;text-align:center;letter-spacing:.08em}
+.login button{width:100%}
+.crest{width:58px;height:58px;margin:0 auto 26px;border:1px solid var(--pri);transform:rotate(45deg);display:flex;align-items:center;justify-content:center}
+.crest i{transform:rotate(-45deg);font:600 26px "Cormorant Garamond",Georgia,serif;color:var(--gold);font-style:normal}
+.stars{color:var(--pri);letter-spacing:.4em;font-size:11px;margin-bottom:6px}
+.login h2{font-size:32px;letter-spacing:.3em;margin:0 0 2px}
+.tag{font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--mut);margin-bottom:24px}
+@media(max-width:700px){.wrap{overflow-x:auto}h1{font-size:24px}.top{padding:12px 16px}.brand{font-size:18px;letter-spacing:.25em}}
+.okmsg{background:#14231a;border:1px solid var(--ok);color:#a9d6b3;padding:8px 12px;border-radius:2px;margin-bottom:12px}
+code{background:#101013;padding:2px 6px;border-radius:2px;color:var(--gold);word-break:break-all}
+.muted{color:var(--mut)}
+.scroll{overflow-x:auto}
+.top form{display:inline}
+.badge.terisi{border-color:var(--bad);color:#d98a86}
+.badge.tersedia{border-color:var(--ok);color:#8fcf9f}
